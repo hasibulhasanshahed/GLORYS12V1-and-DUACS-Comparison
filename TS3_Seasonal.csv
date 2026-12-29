@@ -1,0 +1,33 @@
+Season,Quantity,Level,N,Bias,RMSE,r,Amp_ratio,RRMSE_pct,r_CI_low,r_CI_high
+Winter (DJF),Eastward,cell-month pooled,327987,0.005,0.097,0.851,1.020,49.541,-,-
+Winter (DJF),Northward,cell-month pooled,327987,-0.001,0.092,0.825,1.034,46.990,-,-
+Winter (DJF),Speed,cell-month pooled,327987,0.002,0.091,0.757,1.067,46.664,-,-
+Winter (DJF),Eastward deseasonalised,cell-month pooled,327987,0,0.090,0.817,1.003,46.185,-,-
+Winter (DJF),Northward deseasonalised,cell-month pooled,327987,0,0.087,0.784,1.032,44.467,-,-
+Winter (DJF),Speed deseasonalised,cell-month pooled,327987,0,0.087,0.684,1.073,44.479,-,-
+Winter (DJF),Speed (monthly domain),monthly domain,99,-,0.012,0.920,-,-,0.879,0.944
+Winter (DJF),Speed deseasonalised (monthly domain),monthly domain,99,-,0.011,0.897,-,-,0.830,0.929
+Pre-monsoon (MAM),Eastward,cell-month pooled,327987,0.001,0.113,0.913,1.000,40.979,-,-
+Pre-monsoon (MAM),Northward,cell-month pooled,327987,0.003,0.104,0.875,1.009,37.744,-,-
+Pre-monsoon (MAM),Speed,cell-month pooled,327987,-0.003,0.107,0.871,1.032,38.879,-,-
+Pre-monsoon (MAM),Eastward deseasonalised,cell-month pooled,327987,0,0.107,0.891,1.001,38.881,-,-
+Pre-monsoon (MAM),Northward deseasonalised,cell-month pooled,327987,0,0.099,0.852,1.015,35.998,-,-
+Pre-monsoon (MAM),Speed deseasonalised,cell-month pooled,327987,0,0.104,0.808,1.052,37.554,-,-
+Pre-monsoon (MAM),Speed (monthly domain),monthly domain,99,-,0.014,0.945,-,-,0.914,0.969
+Pre-monsoon (MAM),Speed deseasonalised (monthly domain),monthly domain,99,-,0.014,0.935,-,-,0.889,0.966
+Monsoon (JJAS),Eastward,cell-month pooled,437316,0.004,0.089,0.908,0.993,40.872,-,-
+Monsoon (JJAS),Northward,cell-month pooled,437316,-0.005,0.089,0.850,1.012,40.868,-,-
+Monsoon (JJAS),Speed,cell-month pooled,437316,-0.002,0.085,0.844,1.016,38.999,-,-
+Monsoon (JJAS),Eastward deseasonalised,cell-month pooled,437316,0,0.083,0.893,1.004,37.893,-,-
+Monsoon (JJAS),Northward deseasonalised,cell-month pooled,437316,0,0.084,0.843,1.024,38.180,-,-
+Monsoon (JJAS),Speed deseasonalised,cell-month pooled,437316,0,0.082,0.787,1.034,37.522,-,-
+Monsoon (JJAS),Speed (monthly domain),monthly domain,132,-,0.012,0.974,-,-,0.963,0.983
+Monsoon (JJAS),Speed deseasonalised (monthly domain),monthly domain,132,-,0.012,0.957,-,-,0.928,0.974
+Post-monsoon (ON),Eastward,cell-month pooled,218658,0.003,0.093,0.861,1.012,46.120,-,-
+Post-monsoon (ON),Northward,cell-month pooled,218658,-0.004,0.093,0.845,1.006,46.115,-,-
+Post-monsoon (ON),Speed,cell-month pooled,218658,-0.003,0.092,0.805,1.041,45.543,-,-
+Post-monsoon (ON),Eastward deseasonalised,cell-month pooled,218658,0,0.086,0.821,1.016,42.632,-,-
+Post-monsoon (ON),Northward deseasonalised,cell-month pooled,218658,0,0.087,0.797,1.027,43.003,-,-
+Post-monsoon (ON),Speed deseasonalised,cell-month pooled,218658,0,0.087,0.707,1.068,43.006,-,-
+Post-monsoon (ON),Speed (monthly domain),monthly domain,66,-,0.011,0.928,-,-,0.896,0.958
+Post-monsoon (ON),Speed deseasonalised (monthly domain),monthly domain,66,-,0.011,0.922,-,-,0.892,0.953

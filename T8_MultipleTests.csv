@@ -1,0 +1,22 @@
+Family,Test,p_before_BH,p_BH,Significant_BH
+Annual correlation,U,1.70E-22,6.78E-22,TRUE
+Detrended annual correlation,U,6.36E-23,1.65E-22,TRUE
+Annual correlation,V,2.17E-07,2.17E-07,TRUE
+Detrended annual correlation,V,1.22E-07,1.22E-07,TRUE
+Annual correlation,speed,3.44E-19,6.89E-19,TRUE
+Detrended annual correlation,speed,1.06E-22,1.65E-22,TRUE
+Annual correlation,SLA,1.88E-12,2.51E-12,TRUE
+Detrended annual correlation,SLA,1.24E-22,1.65E-22,TRUE
+Trend (TFPW-MK),U GLORYS,0.21,0.39,FALSE
+Trend (TFPW-MK),U DUACS,0.39,0.54,FALSE
+Trend (TFPW-MK),U GLORYS minus DUACS,0.03,0.07,FALSE
+Trend (TFPW-MK),V GLORYS,0.51,0.60,FALSE
+Trend (TFPW-MK),V DUACS,0.77,0.83,FALSE
+Trend (TFPW-MK),V GLORYS minus DUACS,0.41,0.54,FALSE
+Trend (TFPW-MK),speed GLORYS,0.87,0.87,FALSE
+Trend (TFPW-MK),speed DUACS,0.41,0.54,FALSE
+Trend (TFPW-MK),speed GLORYS minus DUACS,7.06E-06,3.06E-05,TRUE
+Trend (TFPW-MK),SLA GLORYS,1.50E-07,9.75E-07,TRUE
+Trend (TFPW-MK),SLA DUACS,5.37E-08,6.98E-07,TRUE
+Trend (TFPW-MK),SLA GLORYS minus DUACS,0.002,0.006,TRUE
+Trend (TFPW-MK),Direction Cell-month direction error,0.13,0.29,FALSE

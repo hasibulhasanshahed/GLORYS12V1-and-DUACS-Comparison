@@ -1,0 +1,10 @@
+P_threshold,Persistence_rule,Threshold_value,Eligible_cells,Persistent_cells,Persistent_pct,Null_mean,Null_95pct,Ratio_obs_to_null_mean_NOT_REPORTED,Spatial_field_p_value,Inference_status
+70,0.4,0.616,3313,985,29.731,,,,,Descriptive only; spatially constrained null not implemented
+70,0.5,0.616,3313,871,26.290,,,,,Descriptive only; spatially constrained null not implemented
+70,0.6,0.616,3313,748,22.578,,,,,Descriptive only; spatially constrained null not implemented
+75,0.4,0.653,3313,833,25.143,,,,,Descriptive only; spatially constrained null not implemented
+75,0.5,0.653,3313,721,21.763,,,,,Descriptive only; spatially constrained null not implemented
+75,0.6,0.653,3313,615,18.563,,,,,Descriptive only; spatially constrained null not implemented
+80,0.4,0.697,3313,681,20.555,,,,,Descriptive only; spatially constrained null not implemented
+80,0.5,0.697,3313,570,17.205,,,,,Descriptive only; spatially constrained null not implemented
+80,0.6,0.697,3313,462,13.945,,,,,Descriptive only; spatially constrained null not implemented

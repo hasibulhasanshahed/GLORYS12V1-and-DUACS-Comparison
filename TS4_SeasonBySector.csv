@@ -1,0 +1,13 @@
+Season,Sector,r_speed,r_CI_low,r_CI_high,RMSE
+Winter (DJF),Western,0.931,0.889,0.963,0.031
+Winter (DJF),Central,0.927,0.893,0.938,0.017
+Winter (DJF),Eastern,0.805,0.715,0.862,0.016
+Pre-monsoon (MAM),Western,0.952,0.931,0.970,0.035
+Pre-monsoon (MAM),Central,0.941,0.909,0.967,0.020
+Pre-monsoon (MAM),Eastern,0.906,0.858,0.936,0.018
+Monsoon (JJAS),Western,0.933,0.903,0.954,0.033
+Monsoon (JJAS),Central,0.972,0.965,0.980,0.018
+Monsoon (JJAS),Eastern,0.950,0.912,0.966,0.016
+Post-monsoon (ON),Western,0.895,0.847,0.934,0.045
+Post-monsoon (ON),Central,0.909,0.886,0.929,0.017
+Post-monsoon (ON),Eastern,0.783,0.709,0.857,0.016

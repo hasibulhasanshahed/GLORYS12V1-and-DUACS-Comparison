@@ -1,0 +1,19 @@
+Level,Variable,Sector,N_months,Corr,n_eff,p_adj,Corr_CI_low,Corr_CI_high,RMSE,RMSE_CI_low,RMSE_CI_high
+monthly domain,U,Western,396,0.98,166.50,1.31E-121,0.98,0.99,0.04,0.03,0.04
+monthly domain,U,Central,396,0.98,143.35,5.97E-109,0.98,0.99,0.01,0.01,0.01
+monthly domain,U,Eastern,396,0.95,202.04,2.59E-107,0.95,0.96,0.01,0.01,0.01
+monthly domain,V,Western,396,0.98,179.15,6.51E-125,0.97,0.98,0.03,0.03,0.03
+monthly domain,V,Central,396,0.94,322.83,3.19E-153,0.92,0.96,0.01,0.01,0.01
+monthly domain,V,Eastern,396,0.97,188.57,1.34E-112,0.96,0.97,0.01,0.01,0.01
+monthly domain,Speed,Western,396,0.95,250.81,2.34E-125,0.94,0.96,0.04,0.03,0.04
+monthly domain,Speed,Central,396,0.97,108.36,6.41E-68,0.97,0.98,0.02,0.02,0.02
+monthly domain,Speed,Eastern,396,0.92,136.64,1.09E-55,0.89,0.94,0.02,0.01,0.02
+monthly domain,U_deseason,Western,396,0.97,226.05,6.46E-135,0.96,0.97,0.03,0.03,0.04
+monthly domain,U_deseason,Central,396,0.97,226.72,1.72E-139,0.96,0.98,0.01,0.01,0.01
+monthly domain,U_deseason,Eastern,396,0.91,301.60,2.76E-119,0.90,0.93,0.01,0.01,0.01
+monthly domain,V_deseason,Western,396,0.95,291.12,2.45E-150,0.94,0.96,0.03,0.02,0.03
+monthly domain,V_deseason,Central,396,0.94,325.24,1.52E-149,0.92,0.95,0.01,0.01,0.01
+monthly domain,V_deseason,Eastern,396,0.94,329.51,1.65E-150,0.92,0.95,0.01,0.01,0.01
+monthly domain,Speed_deseason,Western,396,0.93,252.27,2.96E-109,0.91,0.94,0.03,0.03,0.04
+monthly domain,Speed_deseason,Central,396,0.93,157.30,1.23E-69,0.91,0.95,0.02,0.02,0.02
+monthly domain,Speed_deseason,Eastern,396,0.90,139.83,5.55E-52,0.86,0.93,0.02,0.01,0.02

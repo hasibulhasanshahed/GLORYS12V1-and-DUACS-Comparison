@@ -1,0 +1,4 @@
+Min_speed_m_s,N,Retained_pct,Mean_abs_angle_deg,Median_abs_angle_deg,Within_30_deg_pct
+0.02,1282085,97.72,30.92,18.20,66.92
+0.05,1154301,87.98,26.58,16.41,71.34
+0.1,881849,67.22,19.78,13.45,80.01

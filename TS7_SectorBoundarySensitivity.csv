@@ -1,0 +1,10 @@
+Level,Boundaries,Sector,N,Speed_corr,Speed_RMSE,Speed_rel_RMSE_pct
+cell-month pooled,Default 80-84.5-89-94,Western,170280,0.836,0.125,36.697
+cell-month pooled,Default 80-84.5-89-94,Central,539352,0.843,0.097,36.705
+cell-month pooled,Default 80-84.5-89-94,Eastern,602316,0.704,0.080,50.960
+cell-month pooled,Equal width 80-83.3-86.7-94,Western,91872,0.819,0.137,39.455
+cell-month pooled,Equal width 80-83.3-86.7-94,Central,302544,0.856,0.103,34.116
+cell-month pooled,Equal width 80-83.3-86.7-94,Eastern,917532,0.795,0.085,45.467
+cell-month pooled,Shifted 80-85-89.5-94,Western,214236,0.840,0.121,36.263
+cell-month pooled,Shifted 80-85-89.5-94,Central,569052,0.837,0.095,37.593
+cell-month pooled,Shifted 80-85-89.5-94,Eastern,528660,0.671,0.078,52.509

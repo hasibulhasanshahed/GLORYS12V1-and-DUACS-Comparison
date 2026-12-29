@@ -1,0 +1,4 @@
+Shelf_depth_m,Deep_cells,Shelf_cells_removed,Cell_months,Speed_corr,Speed_RMSE,Speed_rel_RMSE_pct,Speed_amp_ratio,Eastward_corr,Eastward_rel_RMSE_pct,Northward_corr,Northward_rel_RMSE_pct,Speed_diff_trend_per_decade,Speed_diff_CI_low_per_decade,Speed_diff_CI_high_per_decade,Speed_diff_trend_pct_of_mean_per_decade
+100,3466,724,1370556,0.84,0.09,42.22,1.03,0.90,44.15,0.85,42.22,-0.004,-0.006,-0.002,-1.77
+200,3314,876,1311948,0.84,0.09,41.78,1.03,0.90,43.77,0.85,42.11,-0.004,-0.006,-0.003,-1.8
+500,3213,977,1272348,0.84,0.09,41.43,1.03,0.90,43.51,0.85,41.92,-0.004,-0.006,-0.003,-1.8
